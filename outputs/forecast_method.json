@@ -1,0 +1,19 @@
+{
+  "selected": "last_value",
+  "rolling_one_step_mae": {
+    "last_value": 55.0,
+    "mean": 149.67797619047622,
+    "trend": 118.14166666666802
+  },
+  "historical_weekly_orders": [
+    3946.0,
+    3766.0,
+    3791.0,
+    3560.0,
+    3538.0,
+    3637.0,
+    3567.0,
+    3538.0
+  ],
+  "scenario": "forecast +/- 2*rolling MAE, not a calibrated interval"
+}

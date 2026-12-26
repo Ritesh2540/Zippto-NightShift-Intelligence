@@ -1,0 +1,115 @@
+{
+  "01": [
+    {
+      "delivered_orders": 316981
+    }
+  ],
+  "02": [
+    {
+      "city": "Bengaluru",
+      "net_gmv_inr": 32123771.74,
+      "city_rank": 1
+    },
+    {
+      "city": "Mumbai",
+      "net_gmv_inr": 29164027.49,
+      "city_rank": 2
+    },
+    {
+      "city": "Gurugram",
+      "net_gmv_inr": 17017372.66,
+      "city_rank": 3
+    },
+    {
+      "city": "Hyderabad",
+      "net_gmv_inr": 16815852.52,
+      "city_rank": 4
+    }
+  ],
+  "03": [
+    {
+      "night_share_pct": 16.890390615106547
+    }
+  ],
+  "04": [
+    {
+      "time_band": "Night",
+      "aov_inr": 475.07597246361996
+    },
+    {
+      "time_band": "Day",
+      "aov_inr": 575.3007707278558
+    }
+  ],
+  "05": [
+    {
+      "time_band": "Night",
+      "on_time_pct": 80.31216985311659
+    },
+    {
+      "time_band": "Day",
+      "on_time_pct": 66.58401612378188
+    }
+  ],
+  "06": [
+    {
+      "time_band": "Night",
+      "orders": 29343,
+      "cm_per_order_inr": -21.521774515216574
+    },
+    {
+      "time_band": "Day",
+      "orders": 144383,
+      "cm_per_order_inr": 97.17427785265578
+    }
+  ],
+  "07": [
+    {
+      "city": "Hyderabad",
+      "night_cm_per_order_inr": -52.14308919185932
+    }
+  ],
+  "08": [
+    {
+      "night_customers": 8968,
+      "repeat_customers": 7687,
+      "night_repeat_pct": 85.71587867975022
+    }
+  ],
+  "09": [
+    {
+      "time_band": "Night",
+      "refund_rate_pct": 2.718752410706824
+    },
+    {
+      "time_band": "Day",
+      "refund_rate_pct": 1.8103980846462953
+    }
+  ],
+  "10": [
+    {
+      "duplicate_rows_removed": 3702
+    }
+  ],
+  "11": [
+    {
+      "raw_utc_rows": 102224
+    }
+  ],
+  "12": [
+    {
+      "experiment_group": "free_delivery",
+      "assigned_users": 21098,
+      "night_orders": 15754,
+      "night_orders_per_user": 0.74670584889563,
+      "lift_pct": 14.854997818945147
+    },
+    {
+      "experiment_group": "control",
+      "assigned_users": 20902,
+      "night_orders": 13589,
+      "night_orders_per_user": 0.6501291742416994,
+      "lift_pct": 14.854997818945147
+    }
+  ]
+}
